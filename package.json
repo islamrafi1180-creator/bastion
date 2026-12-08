@@ -1,0 +1,30 @@
+{
+  "name": "bastion",
+  "version": "1.0.0",
+  "description": "A neon tower defence game where you build the maze. Enemies re-route in real time using flow-field path finding.",
+  "author": "Rafikul Islam",
+  "homepage": "https://islamrafi1180-creator.github.io/bastion/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/islamrafi1180-creator/bastion.git"
+  },
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve .",
+    "test": "node --test",
+    "balance": "node tools/balance.js",
+    "format": "npx --yes prettier@3 --write \"js/**/*.js\" \"tests/**/*.js\" \"tools/**/*.js\" \"css/*.css\" index.html"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "tower-defence",
+    "game",
+    "canvas",
+    "pathfinding",
+    "javascript"
+  ],
+  "license": "MIT"
+}

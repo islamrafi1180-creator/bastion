@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Bastion · Neon tower defence</title>
+    <meta name="description" content="Bastion is a neon tower defence game where you build the maze. Enemies re-route around every tower you place." />
+    <meta name="theme-color" content="#05070e" />
+    <meta property="og:title" content="Bastion · Neon tower defence" />
+    <meta property="og:description" content="Build the maze. Hold the line. A browser tower defence game with live path finding." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://islamrafi1180-creator.github.io/bastion/" />
+    <meta property="og:image" content="https://islamrafi1180-creator.github.io/bastion/docs/social.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="module" src="js/main.js"></script>
+  </head>
+  <body class="in-menu">
+    <div id="app" class="app">
+      <main id="stage" class="stage">
+        <canvas id="game" aria-label="Game board. Use the build bar or number keys 1 to 6 to choose a tower, then click a tile to build."></canvas>
+        <div id="paused-badge" class="paused-badge" hidden>Paused · press Space to resume</div>
+      </main>
+      <div id="overlay" class="overlay" hidden></div>
+    </div>
+    <noscript><p style="color: #fff; padding: 2rem; font-family: system-ui">Bastion needs JavaScript to run.</p></noscript>
+  </body>
+</html>
